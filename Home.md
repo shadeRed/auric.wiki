@@ -3,7 +3,7 @@
 
 *an open source module based Discord.js bot engine/framework*
 
-to get started, simply run `npm install -g auric` in the command-line which will install both the auric engine itself and the cli tools that come along with it.
+to get started, simply run `npm install -g auric` in the command-line which will install both the auric engine itself and the cli tools that come along with it. you can then simply type `auric` into the command-line to get a list of everything you can do with it.
 
 auric as of the time of publishing it, was written entirely by me. with that said, there's probably a plethora of bugs that may need to be squashed, but I see vast potential in this project and I encourage you to come check it out and even help me continue to build it :)
 
